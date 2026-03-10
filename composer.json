@@ -1,0 +1,42 @@
+{
+    "name": "psc-acme/extension-catalog",
+    "description": "Package extension-catalog for psc-acme organization",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Philipp Scheit",
+            "email": "p.scheit@packagist.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "PscAcme\\ExtensionCatalog\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.1",
+        "symfony/http-foundation": "^7.0",
+        "symfony/yaml": "^7.0",
+        "symfony/uid": "^7.0",
+        "symfony/cache": "^7.0",
+        "doctrine/orm": "^3.0",
+        "webmozart/assert": "^1.0"
+    },
+    "require-dev": {
+        "phpstan/phpstan": "^1.0",
+        "mockery/mockery": "^1.6",
+        "friendsofphp/php-cs-fixer": "^3.0"
+    },
+    "minimum-stability": "stable",
+    "config": {
+        "secure-http": false
+    },
+    "repositories": {
+        "private-packagist": {
+            "type": "composer",
+            "url": "http://repo.packagist.com.lo/psc-acme/"
+        },
+        "packagist.org": false
+    }
+}
